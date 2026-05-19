@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name_tutor">AI Tutor</string>
+    <string name="math">Toán</string>
+    <string name="programming">Lập trình</string>
+    <string name="english">Tiếng Anh</string>
+    <string name="hint_question">Nhập câu hỏi...</string>
+    <string name="voice_prompt">Nói câu hỏi của bạn</string>
+    <string name="suggestion_math">Giải phương trình bậc 2: x^2 - 3x + 2 = 0</string>
+    <string name="suggestion_python">Giải thích vòng lặp for trong Python</string>
+    <string name="suggestion_english">Động từ to be trong tiếng Anh là gì?</string>
+    <string name="history_title">Lịch sử học tập</string>
+    <string name="no_history">Không có lịch sử</string>
+    <string name="deleted">Đã xóa</string>
+    <string name="delete_confirm_title">Xóa câu hỏi</string>
+    <string name="delete_confirm_message">Bạn có chắc muốn xóa: "%s..."?</string>
+    <string name="delete">Xóa</string>
+    <string name="cancel">Hủy</string>
+    <string name="clear_all_title">Xóa toàn bộ lịch sử</string>
+    <string name="clear_all_message">Bạn có chắc chắn muốn xóa tất cả?</string>
+    <string name="dialog_title_clear_history">Xóa toàn bộ lịch sử</string>
+    <string name="dialog_message_clear_history">Bạn có chắc muốn xóa tất cả các cuộc hội thoại? Hành động này không thể hoàn tác.</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="copy_success">Đã sao chép</string>
+    <string name="read_answer">Đọc câu trả lời</string>
+    <string name="copy_answer">Sao chép câu trả lời</string>
+    <string name="chat_ai_title">AI Tutor</string>
+    <string name="chat_user_title">Bạn</string>
+    <string name="error_empty_question">Vui lòng nhập câu hỏi</string>
+    <string name="loading_deleting">Đang xóa...</string>
+    <string name="prompt_voice_input">Nói câu hỏi của bạn</string>
+</resources>
