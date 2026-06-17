@@ -11,14 +11,14 @@ import kotlinx.coroutines.withContext
 class Repository(context: Context) {
     private val dao = ChatDatabase.getDatabase(context).chatMessageDao()
     private val generativeModel = GenerativeModel(
-        modelName = "gemini-3-flash-preview",
-        apiKey = "AIzaSyB2f7YDQsV6fwng5lxE8EvWWbraCbXGgaA"
+        modelName = "gemini-3.5-flash",
+        apiKey = "AQ.Ab8RN6JWX2cpYYxSLYjGbs9aTSHO7mql3iodqseI0W5F3D5jCA"
     )
 
     suspend fun sendMessage(question: String, category: String): String {
         return withContext(Dispatchers.IO) {
             try {
-                val prompt = "Bạn là một gia sư AI. Hãy trả lời câu hỏi sau thuộc chủ đề $category. Câu hỏi: $question"
+                val prompt = "Bạn là một gia sư AI,là thầy. Hãy trả lời câu hỏi sau thuộc chủ đề $category. Câu hỏi: $question"
                 val response = generativeModel.generateContent(prompt)
                 response.text ?: "Xin lỗi, tôi chưa có câu trả lời."
             } catch (e: Exception) {
