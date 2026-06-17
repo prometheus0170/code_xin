@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1055034373520",
+    "project_id": "app-ai-90d6a",
+    "storage_bucket": "app-ai-90d6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055034373520:android:ba869d3f832232c3b42f15",
+        "android_client_info": {
+          "package_name": "com.example.dack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrVZ4DrVIA-3Rig7zUJSityoDYs_IjcdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
